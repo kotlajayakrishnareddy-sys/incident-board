@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Incident Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="text-align:right"><button onclick="window.location.href='index.html'">Logout</button></div>
+<h1>🚨 Incident Management Board</h1>
+<p>Cehpoint - Full Stack Project</p>
+
+<div class="report">
+<b>Total: <span id="total">0</span></b> |
+<b>Open: <span id="openCount">0</span></b> |
+<b>Resolved: <span id="resolvedCount">0</span></b>
+</div>
+
+<div class="form">
+<input id="title" placeholder="Incident Title - Ex: Server Down">
+<input id="desc" placeholder="Description">
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+<button onclick="addIncident()">+ Add Incident</button>
+</div>
+
+<table>
+<tr><th>Title</th><th>Description</th><th>Priority</th><th>Status</th><th>SLA Timer</th><th>Action</th></tr>
+<tbody id="list"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

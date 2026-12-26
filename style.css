@@ -1,0 +1,13 @@
+body{font-family:Arial; padding:20px; background:#eef2f7}
+h1{color:#1a3a5f}
+.center{display:flex; justify-content:center; align-items:center; height:100vh}
+.login-box{background:white; padding:30px; border-radius:10px; width:320px; text-align:center; box-shadow:0 0 10px #ccc}
+.login-box input{width:90%; display:block; margin:10px auto; padding:9px}
+.login-box button{width:95%; padding:10px}
+.report{background:white; padding:12px; border-radius:8px; margin:15px 0}
+.form{background:white; padding:15px; border-radius:8px}
+input,select,button{padding:9px; margin:5px; border-radius:5px; border:1px solid #ccc}
+button{background:#1a3a5f; color:white; cursor:pointer}
+table{width:100%; background:white; margin-top:15px; border-collapse:collapse}
+th{background:#1a3a5f; color:white; padding:10px}
+td{border:1px solid #ddd; padding:10px; text-align:center}

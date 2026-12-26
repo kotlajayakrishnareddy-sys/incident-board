@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login - Cehpoint</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+<div class="login-box">
+<h1>🚨 Cehpoint</h1>
+<p>Incident Management Board</p>
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+<p style="font-size:12px">Username: admin / Password: 1234</p>
+<p id="msg" style="color:red"></p>
+</div>
+<script>
+function login(){
+  let u = document.getElementById("user").value;
+  let p = document.getElementById("pass").value;
+  if(u=="admin" && p=="1234"){
+    window.location.href="board.html";
+  } else {
+    document.getElementById("msg").innerText="Thappu! admin / 1234 veyyi Thalli";
+  }
+}
+</script>
+</body>
+</html>
